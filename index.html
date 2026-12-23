@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr" data-devir="90">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sen Doğduğunda Türkiye</title>
+    <meta name="description" content="Doğum yılını seç, o yılın Türkiye’sini gör: nüfus, müzik, futbol, televizyon ve fiyatlar." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:url" content="https://tkbaaa.github.io/sen-dogdugunda-turkiye/" />
+    <meta property="og:title" content="Sen Doğduğunda Türkiye" />
+    <meta property="og:description" content="Doğum yılını seç, o yılın Türkiye’sini gör." />
+    <meta property="og:image" content="https://tkbaaa.github.io/sen-dogdugunda-turkiye/onizleme.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ahşap masada ince belli çay, eski televizyon, kasetçalar ve kırmızı 1990 rakamları" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#8fc9b6" />
+    <link rel="icon" href="/simge.svg" type="image/svg+xml" />
+    <script>
+      try {
+        var t = localStorage.getItem('tema');
+      } catch (e) {}
+      document.documentElement.dataset.tema = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'aksam' : 'gunduz');
+    </script>
+  </head>
+  <body>
+    <a class="atla" href="#hikaye">Hikâyeye geç</a>
+    <canvas id="sahne" role="img" aria-label="Bir sehpada ince belli çay bardağı ve seçilen yılın eşyaları"></canvas>
+    <div id="yedek-yil" aria-hidden="true">1990</div>
+    <div class="perde" aria-hidden="true"></div>
+
+    <header class="ust">
+      <a class="marka cam" href="#acilis">Sen doğduğunda <b id="marka-yil">1990</b></a>
+      <button class="yuvarlak cam kart-ac" type="button" aria-label="Bu yılın kartını paylaş">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.5V3.2M8.2 6.8 12 3l3.8 3.8M8.5 10H6.8A1.8 1.8 0 0 0 5 11.8v7.4A1.8 1.8 0 0 0 6.8 21h10.4a1.8 1.8 0 0 0 1.8-1.8v-7.4a1.8 1.8 0 0 0-1.8-1.8h-1.7" /></svg>
+      </button>
+      <button id="tema" class="yuvarlak cam" type="button" aria-label="Akşam görünümü" aria-pressed="false">
+        <svg class="ay" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z" /></svg>
+        <svg class="gunes" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" /></svg>
+      </button>
+    </header>
+
+    <main>
+      <section id="acilis" class="acilis" data-cekim="acilis">
+        <h1>Sen doğduğunda Türkiye</h1>
+        <div class="panel cam">
+          <p id="etiket">Doğduğun yılı seç</p>
+          <div id="tekerlek" aria-labelledby="etiket"></div>
+          <button id="kesfet" class="dugme" type="button">1990 hikâyesini aç</button>
+        </div>
+      </section>
+      <div id="hikaye" tabindex="-1"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
