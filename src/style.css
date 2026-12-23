@@ -166,6 +166,8 @@ a { color: inherit; text-underline-offset: 0.18em; }
   .metin { position: relative; isolation: isolate; }
   .metin::before { content: ''; position: absolute; z-index: -1; inset: -84px -22px -110px; background: linear-gradient(transparent, var(--duvar) 84px, var(--duvar) calc(100% - 90px), transparent); }
   .acilis h1 { max-width: 12ch; font-size: 1.9rem; }
+  /* Açılışta başlığın üstüne binmesin; hikâyeye girince gelir. */
+  :root:not(.okuyor) .ust .kart-ac { visibility: hidden; }
   .bolum { min-height: 150svh; align-items: flex-end; padding: 0 22px 34px; }
   .metin { width: 100%; max-width: 520px; margin: 0 auto; }
   .metin h2 { font-size: clamp(1.95rem, 8.6vw, 2.7rem); margin-bottom: 10px; }
